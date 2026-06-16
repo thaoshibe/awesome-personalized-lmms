@@ -62,14 +62,25 @@ Please feel free to create a pull request to add papers or edit any informations
 |─── Robotics ───  |
 | [See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent](https://arxiv.org/abs/2602.23806) | arXiv | 2026 | image, text | text | |
 |─── Agentic ───  |
+| [VisualClaw: A Real-Time, Personalized Agent for the Physical World](https://arxiv.org/abs/2606.16295) | arXiv | 2026 | video, image, text | text | [Page](https://ucsc-vlaa.github.io/VisualClaw/) |
+| [Personal AI Agent for Camera Roll VQA](https://arxiv.org/abs/2606.05275) | arXiv | 2026 | image, text | text | [Page](https://thaoshibe.github.io/camroll) |
+| [PersonaTree: Structured Lifecycle Memory for Person Understanding in LLM Agents](https://arxiv.org/abs/2606.04780) | arXiv | 2026 | text | text | |
+| [Personal Visual Memory from Explicit and Implicit Evidence](https://arxiv.org/abs/2605.28806) | arXiv | 2026 | image, text | text | [Page](https://viettmab.github.io/visualmem-page/) |
+| [PersonalHomeBench: Evaluating Agents in Personalized Smart Homes](https://arxiv.org/abs/2604.16813) | arXiv | 2026 | image, text | text | |
+| [OmniMem: Autoresearch-Guided Discovery of Lifelong Multimodal Agent Memory](https://arxiv.org/abs/2604.01007) | arXiv | 2026 | image, text | text | [Code](https://github.com/aiming-lab/SimpleMem) |
+| [PEARL: Personalized Streaming Video Understanding Model](https://arxiv.org/abs/2603.20422) | arXiv | 2026 | video, text | text | [Code](https://github.com/Yuanhong-Zheng/PEARL) |
 | [According to Me: Long-Term Personalized Referential Memory QA](https://arxiv.org/abs/2603.01990) | arXiv | 2026 | image, text | text | [Code](https://github.com/JingbiaoMei/ATM-Bench) |
+| [ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context](https://arxiv.org/abs/2603.01357) | arXiv | 2026 | text | text | |
+| [LifeEval: A Multimodal Benchmark for Assistive AI in Egocentric Daily Life Tasks](https://arxiv.org/abs/2603.00490) | arXiv | 2026 | video, text | text | |
 | [PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory](https://arxiv.org/abs/2512.06688) | arXiv | 2025 | text | text | [Data](https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2) |
+| [PersonaAgent: Bridging Memory and Action for Personalized LLM Agents](https://arxiv.org/abs/2506.06254) | arXiv | 2025 | text | text | |
 |─── Unified Models ───  |
 | [TAMEing Long Contexts in Personalization: Towards Training-Free and State-Aware MLLM Personalized Assistant](https://www.arxiv.org/abs/2512.21616) | KDD | 2025 | image, text | image, text | [Code](https://github.com/ronpay/TAME) |
 | [UniCTokens: Boosting Personalized Understanding and Generation via Unified Concept Tokens](https://arxiv.org/abs/2505.14671) | NeurIPS | 2025 | image, text | image, text | [Page](https://chawuciren11.github.io/UniCTokens.github.io/) |
 | [YoChameleon: Personalized Vision and Language Generation](https://arxiv.org/abs/2504.20998) | CVPR | 2025 | image, text | image, text | [Page](https://thaoshibe.github.io/YoChameleon/)|
 |─── Vision Language Model ───  |
-| [Personal Visual Context Learning in Large Multimodal Models](https://vision.cs.utexas.edu/projects/PersonalVCL/) | arXiv | 2026 | video, image, text | text | [Page](https://vision.cs.utexas.edu/projects/PersonalVCL/) |
+| [Personal Visual Context Learning in Large Multimodal Models](https://arxiv.org/abs/2605.10936) | arXiv | 2026 | video, image, text | text | [Page](https://vision.cs.utexas.edu/projects/PersonalVCL/) |
+| [PersonaVLM: Long-Term Personalized Multimodal LLMs](https://arxiv.org/abs/2604.13074) | CVPR | 2026 | image, text | text | [Page](https://personavlm.github.io/), [Code](https://github.com/MiG-NJU/PersonaVLM) |
 | [PEARL: Personalized Streaming Video Understanding Model](https://arxiv.org/abs/2603.20422) | arXiv | 2026 | video, text | text | [Code](https://github.com/Yuanhong-Zheng/PEARL) |
 | [Ego: Embedding-Guided Personalization of Vision-Language Models](https://arxiv.org/abs/2603.09771) | arXiv | 2026 | video, image, text | text | |
 | [Contextualized Visual Personalization in Vision-Language Models](https://arxiv.org/abs/2602.03454) | ICML | 2026 | image, text | text | [Page](https://oyt9306.github.io/covip.github.io/), [Code](https://github.com/oyt9306/CoViP) |
@@ -105,7 +116,8 @@ Please feel free to create a pull request to add papers or edit any informations
 
 | Title    | Venue    | Year | Link/ Code     |
 |:-------- |:--------:|:----:|:-------------:|
-add https://arxiv.org/html/2603.01493v1 here? code is in https://github.com/LaVieEnRose365/PhotoBench
+| [PhotoBench: Beyond Visual Matching Towards Personalized Intent-Driven Photo Retrieval](https://arxiv.org/abs/2603.01493) | arXiv | 2026 | [Code](https://github.com/LaVieEnRose365/PhotoBench) |
+| [DeepImageSearch: Benchmarking Multimodal Agents for Context-Aware Image Retrieval in Visual Histories](https://arxiv.org/abs/2602.10809) | arXiv | 2026 | [Code](https://github.com/RUC-NLPIR/DeepImageSearch) |
 | [Personalized Representation from Personalized Generation](https://personalized-rep.github.io/) | ICLR | 2025 | [Code](https://github.com/ssundaram21/personalized-rep) |
 | [“This is my unicorn, Fluffy”: Personalizing frozen vision-language representations](https://github.com/NVlabs/PALAVRA) | ECCV | 2024 | [Code](https://github.com/NVlabs/PALAVRA) |
 
