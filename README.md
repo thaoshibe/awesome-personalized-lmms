@@ -62,8 +62,10 @@ Please feel free to create a pull request to add papers or edit any informations
 |─── Robotics ───  |
 | [See, Act, Adapt: Active Perception for Unsupervised Cross-Domain Visual Adaptation via Personalized VLM-Guided Agent](https://arxiv.org/abs/2602.23806) | arXiv | 2026 | image, text | text | |
 |─── Agentic ───  |
-| [VisualClaw: A Real-Time, Personalized Agent for the Physical World](https://arxiv.org/abs/2606.16295) | arXiv | 2026 | video, image, text | text | [Page](https://ucsc-vlaa.github.io/VisualClaw/) |
 | [Personal AI Agent for Camera Roll VQA](https://arxiv.org/abs/2606.05275) | arXiv | 2026 | image, text | text | [Page](https://thaoshibe.github.io/camroll) |
+| [MyPCBench: A Benchmark for Personally Intelligent Computer-Use Agents](https://arxiv.org/abs/2606.16748) | arXiv | 2026 | image, text | text | [Page](https://mypcbench.com/), [Code](https://github.com/ljang0/MyPCBench) |
+| [VisualClaw: A Real-Time, Personalized Agent for the Physical World](https://arxiv.org/abs/2606.16295) | arXiv | 2026 | video, image, text | text | [Page](https://ucsc-vlaa.github.io/VisualClaw/) |
+| [iOSWorld: A Benchmark for Personally Intelligent Phone Agents](https://arxiv.org/abs/2606.09764) | arXiv | 2026 | image, text | text | [Page](https://iosworld.io/), [Code](https://github.com/ljang0/iosworld) |
 | [PersonaTree: Structured Lifecycle Memory for Person Understanding in LLM Agents](https://arxiv.org/abs/2606.04780) | arXiv | 2026 | text | text | |
 | [Personal Visual Memory from Explicit and Implicit Evidence](https://arxiv.org/abs/2605.28806) | arXiv | 2026 | image, text | text | [Page](https://viettmab.github.io/visualmem-page/) |
 | [PersonalHomeBench: Evaluating Agents in Personalized Smart Homes](https://arxiv.org/abs/2604.16813) | arXiv | 2026 | image, text | text | |
