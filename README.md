@@ -79,6 +79,7 @@ Please feel free to create a pull request to add papers or edit any informations
 | [UniCTokens: Boosting Personalized Understanding and Generation via Unified Concept Tokens](https://arxiv.org/abs/2505.14671) | NeurIPS | 2025 | image, text | image, text | [Page](https://chawuciren11.github.io/UniCTokens.github.io/) |
 | [YoChameleon: Personalized Vision and Language Generation](https://arxiv.org/abs/2504.20998) | CVPR | 2025 | image, text | image, text | [Page](https://thaoshibe.github.io/YoChameleon/)|
 |─── Vision Language Model ───  |
+| [Personalize Your Large Vision-language Models With In-context Prompt Tuning](https://arxiv.org/abs/2605.31513) | ECCV | 2026 | image, text | text | |
 | [Personal Visual Context Learning in Large Multimodal Models](https://arxiv.org/abs/2605.10936) | arXiv | 2026 | video, image, text | text | [Page](https://vision.cs.utexas.edu/projects/PersonalVCL/) |
 | [PersonaVLM: Long-Term Personalized Multimodal LLMs](https://arxiv.org/abs/2604.13074) | CVPR | 2026 | image, text | text | [Page](https://personavlm.github.io/), [Code](https://github.com/MiG-NJU/PersonaVLM) |
 | [PEARL: Personalized Streaming Video Understanding Model](https://arxiv.org/abs/2603.20422) | arXiv | 2026 | video, text | text | [Code](https://github.com/Yuanhong-Zheng/PEARL) |
