@@ -12,9 +12,9 @@ Please feel free to create a pull request to add papers or edit any informations
 
 
 
-|<img src="./imgs/yochameleon.png">|
-|:-------- |
-#|**Problem Settings:** Using 3-5 images of a novel concept/subject (e.g., a pet named `<bo>`), can we personalize Large Multimodal Models so that:<br/>(1) They retain their original capabilities (e.g.,  Describe a dog) <br/>while (2) Enabling #tailored their capabilities for the novel concept? (e.g., Describe `<bo>`)|
+#|<img src="./imgs/yochameleon.png">|
+#|:-------- |
+#|**Problem Settings:** Using 3-5 images of a novel concept/subject (e.g., a pet named `<bo>`), can we personalize Large Multimodal Models so that:<br/>(1) They retain #their original capabilities (e.g.,  Describe a dog) <br/>while (2) Enabling #tailored their capabilities for the novel concept? (e.g., Describe `<bo>`)|
 
 
 ### Table of Contents
@@ -40,6 +40,7 @@ Please feel free to create a pull request to add papers or edit any informations
 ### Blogs + Frameworks
 
 **Blogs:**
+- [Awesome Personalization in MLLMs](https://clare-nie.github.io/Awesome-Personalization-in-MLLMs/)!!! 
 - [Personal Intelligence: Connecting Gemini to Google apps](https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/) | Google | 2026
 - [Memory and new controls for ChatGPT](https://openai.com/index/memory-and-new-controls-for-chatgpt/) | OpenAI | 2024
 
