@@ -50,6 +50,9 @@ Please feel free to create a pull request to add papers or edit any informations
 - [nanobot](https://github.com/HKUDS/nanobot) | Ultra-lightweight personal AI assistant | <a href="https://github.com/HKUDS/nanobot/stargazers"><img src="https://img.shields.io/github/stars/HKUDS/nanobot?style=social" alt="GitHub stars"></a>
 - [OpenClaw](https://github.com/openclaw/openclaw) | Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞 | <a href="https://github.com/openclaw/openclaw/stargazers"><img src="https://img.shields.io/github/stars/openclaw/openclaw?style=social" alt="GitHub stars"></a>
 
+**Related Awesome Lists:**
+- [Awesome-Personalization-in-MLLMs](https://github.com/Clare-Nie/Awesome-Personalization-in-MLLMs) | A curated list of papers on personalization in Multimodal Large Language Models | <a href="https://github.com/Clare-Nie/Awesome-Personalization-in-MLLMs/stargazers"><img src="https://img.shields.io/github/stars/Clare-Nie/Awesome-Personalization-in-MLLMs?style=social" alt="GitHub stars"></a>
+
 
 
 ### Papers
