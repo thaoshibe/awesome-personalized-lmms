@@ -53,6 +53,7 @@ Products, open-source frameworks, developer tools, and industry updates for buil
 | LangMem | Developer tool | LangChain | Tools for extracting, managing, and updating long-term agent memories. | [Code](https://github.com/langchain-ai/langmem) |
 | nanobot | Open-source product | HKUDS | Ultra-lightweight personal AI assistant. | [Code](https://github.com/HKUDS/nanobot) · [Stars](https://github.com/HKUDS/nanobot/stargazers) |
 | OpenClaw | Open-source product | OpenClaw | Personal AI assistant for different operating systems and platforms. | [Code](https://github.com/openclaw/openclaw) · [Stars](https://github.com/openclaw/openclaw/stargazers) |
+| Octuo | Personal agent | Tutuo, Inc. | Coordinator and unified entry point for heavy agent users: state a goal and it delegates parts to the agents you already use (Claude Code, Codex, MCP tools, browser and files) and follows up until done, with a visible/editable memory graph of what it knows about you and your work. Especially good at long tasks; native Mac app (macOS 15+) with an iPhone companion (iOS 18+). | [Product](https://www.tutuo.ai/en/octuo/) |
 
 ---
 
