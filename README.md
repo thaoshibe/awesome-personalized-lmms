@@ -60,6 +60,7 @@ Products, open-source frameworks, developer tools, and industry updates for buil
 
 | Title | Venue | Year | Focus | Resources |
 |:------|:-----:|:----:|:------|:----------|
+| [Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms](https://arxiv.org/abs/2612.41901) | arXiv | 2026 | Multimodal personalization targets, capabilities, mechanisms | Paper |
 | [Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions](https://arxiv.org/abs/2602.22680) | arXiv | 2026 | Agents, evaluation | Paper |
 | [A Survey of Personalization: From RAG to Agent](https://arxiv.org/abs/2504.10147) | arXiv | 2025 | RAG, agents | Paper |
 | [A Survey on Personalized Alignment -- The Missing Piece for Large Language Models in Real-World Applications](https://arxiv.org/abs/2503.17003) | arXiv | 2025 | Preference alignment | Paper |
@@ -75,6 +76,7 @@ Products, open-source frameworks, developer tools, and industry updates for buil
 
 | Title | Venue | Year | Method | Modality | Resources |
 |:------|:-----:|:----:|:-------|:---------|:----------|
+| [Learning to Reason over Long-Horizon Personal Visual Data](https://arxiv.org/abs/2612.15482) | arXiv | 2026 | Hierarchical memory, modality-aware reinforcement learning | Image, text | [Page](https://thaoshibe.github.io/multimodal-personal-agent/) |
 | [Personal AI Agent for Camera Roll VQA](https://arxiv.org/abs/2606.05275) | arXiv | 2026 | Personal context, retrieval | Image, text | [Page](https://thaoshibe.github.io/camroll) |
 | [MyPCBench: A Benchmark for Personally Intelligent Computer-Use Agents](https://arxiv.org/abs/2606.16748) | arXiv | 2026 | Personal context, tool use | Image, text | [Page](https://mypcbench.com/) · [Code](https://github.com/ljang0/MyPCBench) |
 | [iOSWorld: A Benchmark for Personally Intelligent Phone Agents](https://arxiv.org/abs/2606.09764) | arXiv | 2026 | Personal context, tool use | Image, text | [Page](https://iosworld.io/) · [Code](https://github.com/ljang0/iosworld) |
@@ -99,6 +101,7 @@ Products, open-source frameworks, developer tools, and industry updates for buil
 
 | Title | Venue | Year | Method | Modality | Resources |
 |:------|:-----:|:----:|:-------|:---------|:----------|
+| [Learning to Write Contextualized Visual Memories for Personal AI Agents](https://arxiv.org/abs/2612.15489) | arXiv | 2026 | Contextualized visual memory, reinforcement learning | Image, text | [Page](https://thaoshibe.github.io/multimodal-personal-agent/) |
 | [PersonaTree: Structured Lifecycle Memory for Person Understanding in LLM Agents](https://arxiv.org/abs/2606.04780) | arXiv | 2026 | Structured memory | Text | Paper |
 | [Personal Visual Memory from Explicit and Implicit Evidence](https://arxiv.org/abs/2605.28806) | arXiv | 2026 | Explicit and implicit memory | Image, text | [Page](https://viettmab.github.io/visualmem-page/) |
 | [From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents](https://arxiv.org/abs/2604.20006) | arXiv | 2026 | Evolving memory, forgetting | Text | Paper |
@@ -134,6 +137,8 @@ Products, open-source frameworks, developer tools, and industry updates for buil
 
 | Title | Venue | Year | Method | Modality | Resources |
 |:------|:-----:|:----:|:-------|:---------|:----------|
+| [SMILE: Small-Large Collaboration for Efficient Long-Term MLLM Personalization](https://openreview.net/forum?id=q7gKctvQzh) | ICLR | 2027 | Small-large collaboration, context distillation | Image, text | Paper |
+| [PersonaTrust: Benchmarking Trustworthy Personalized MLLM Assistants](https://openreview.net/forum?id=fRIys2GjMw) | ICLR | 2027 | Trustworthiness benchmarking, response calibration | Image, text | Paper |
 | [Personalize Your Large Vision-Language Models With In-context Prompt Tuning](https://arxiv.org/abs/2605.31513) | ECCV | 2026 | In-context prompt tuning | Image, text | Paper |
 | [Personal Visual Context Learning in Large Multimodal Models](https://arxiv.org/abs/2605.10936) | arXiv | 2026 | Visual context learning | Video, image, text | [Page](https://vision.cs.utexas.edu/projects/PersonalVCL/) |
 | [PersonaVLM: Long-Term Personalized Multimodal LLMs](https://arxiv.org/abs/2604.13074) | CVPR | 2026 | Long-term personalization | Image, text | [Page](https://personavlm.github.io/) · [Code](https://github.com/MiG-NJU/PersonaVLM) |
@@ -158,6 +163,7 @@ Products, open-source frameworks, developer tools, and industry updates for buil
 
 | Title | Venue | Year | Method | Modality | Resources |
 |:------|:-----:|:----:|:-------|:---------|:----------|
+| [Towards Personalized Visual Imagination from Everyday User–MLLM Interaction with Unified Multimodal Models](https://openreview.net/forum?id=YMruyGtNUV) | ICLR submission | 2027 | Personalized visual imagination (VIMG) | Image, text | Paper |
 | [TAMEing Long Contexts in Personalization: Towards Training-Free and State-Aware MLLM Personalized Assistant](https://arxiv.org/abs/2512.21616) | KDD | 2025 | State-aware, training-free | Image, text | [Code](https://github.com/ronpay/TAME) |
 | [UniCTokens: Boosting Personalized Understanding and Generation via Unified Concept Tokens](https://arxiv.org/abs/2505.14671) | NeurIPS | 2025 | Unified concept tokens | Image, text | [Page](https://chawuciren11.github.io/UniCTokens.github.io/) |
 | [YoChameleon: Personalized Vision and Language Generation](https://arxiv.org/abs/2504.20998) | CVPR | 2025 | Unified understanding and generation | Image, text | [Page](https://thaoshibe.github.io/YoChameleon/) |
