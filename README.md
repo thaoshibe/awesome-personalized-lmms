@@ -199,7 +199,7 @@ Products, open-source frameworks, developer tools, and industry updates for buil
 
 | Name | Year | Concepts | Resources | Notes |
 |:-----|:----:|:--------:|:----------|:------|
-| YFCC-100M-Albums | 2026 | 35,211 users | [Data](https://huggingface.co/datasets/thaoshibe/YFCC100M-Albums) | Metadata-only, user-grouped photo albums from YFCC100M; used in [Learning to Reason over Long-Horizon Personal Visual Data](https://arxiv.org/abs/2612.15482), [Learning to Write Contextualized Visual Memories for Personal AI Agents](https://arxiv.org/abs/2612.15489), and [Personal AI Agent for Camera Roll VQA](https://arxiv.org/abs/2606.05275) |
+| YFCC-100M-Albums | 2026 | 35,211 users | [Data](https://huggingface.co/datasets/thaoshibe/YFCC100M-Albums) | Users' personal photo collections (metadata only), used to explore [long-horizon visual reasoning](https://arxiv.org/abs/2612.15482), [contextualized visual memory](https://arxiv.org/abs/2612.15489), and [camera roll VQA](https://arxiv.org/abs/2606.05275) for personal AI agents |
 | ConCon-Chi | 2024 | 20 | [Data](https://github.com/hsp-iit/concon-chi_benchmark) | Personalized visual concepts |
 | PODS | 2024 | 100 | [Data](https://github.com/ssundaram21/personalized-rep/tree/main/dataset) | Released with Personalized Representation from Personalized Generation |
 | MC-LLaVA | 2024 | Multiple | [Data](https://github.com/arctanxarc/MC-LLaVA) | Multi-concept personalization |
